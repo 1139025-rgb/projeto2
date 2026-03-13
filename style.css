@@ -1,0 +1,14 @@
+body {
+    font-family: "Inter", sans-serif;
+}
+
+.title{
+    font-family: "inter";
+    font-size: 20px;
+    font-weight: bold;
+}
+.container{
+    background-color: #1b6073;
+    border-radius: 5px;
+    padding: 20px 40px;
+}
