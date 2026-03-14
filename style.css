@@ -12,3 +12,42 @@ body {
     border-radius: 5px;
     padding: 20px 40px;
 }
+
+.card{
+    background-color: #fff;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    padding: 10px;
+}
+
+.card :last-child {
+    margin-bottom: 0;
+
+}
+.card > img {
+    width: 100%;
+}
+.card .productName {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.card .productPrice {
+    color: #2c6b9e;
+    font-size: 20px;
+    font-weight: bold;
+}
+.Button{
+    background-color: #db8f51;
+    border-radius: 5px;
+    color: #000;000
+
+    font-size: 20px;
+    font-weight: bold;
+    padding: 20px;
+    text-decoration: none;
+
+
+}
+   
+
